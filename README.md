@@ -18,9 +18,9 @@ It demonstrates the use of multiple Bootstrap components, and custom CSS styling
 -  Brand showcase featuring trusted partner logos
 
 # Tech Stack
-HTML 5 - Page structure
-CSS 3 - Styling
-Bootstrap 5 - Responsive layout & components
+- HTML 5 - Page structure
+- CSS 3 - Styling
+- Bootstrap 5 - Responsive layout & components
 
 Author
 **Ayushi Bhat**
