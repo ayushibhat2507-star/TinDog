@@ -22,5 +22,5 @@ It demonstrates the use of multiple Bootstrap components, and custom CSS styling
 - CSS 3 - Styling
 - Bootstrap 5 - Responsive layout & components
 
-Author
+# Author
 **Ayushi Bhat**
